@@ -21,7 +21,7 @@ Jarvis is a custom-built voice assistant developed in **Python 3.12**, featuring
 - Fetches and reads out daily news headlines using **NewsAPI**
 
 ### Music Playback
-- Plays audio files stored in a local **music library**
+- Plays songs on youtube by storing direct links for songs in a local **music library**.
 
 ### Smart Search and AI Integration
 - Converts speech to text using `recognize_google()`
