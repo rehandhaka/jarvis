@@ -63,7 +63,7 @@ Jarvis is a custom-built voice assistant developed in **Python 3.12**, featuring
    ```bash
    python main.py
 
-##Usage Notes
+## Usage Notes
 
 - Speak clearly into a laptop mic or wired earphones
 
